@@ -1,0 +1,16 @@
+/* Efek glassmorphism dan font */
+body {
+    font-family: 'Inter', sans-serif;
+}
+.weather-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); /* Untuk Safari */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Warna placeholder */
+.custom-placeholder::placeholder {
+    color: #d1d5db; /* abu-abu muda */
+    opacity: 1;
+}
